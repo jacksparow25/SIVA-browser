@@ -1,5 +1,5 @@
 // The workflow overwrites version and updateUrl at build time.
 window.APP_CONFIG = {
   version: "1.0.0",
-  updateUrl: "https://github.com/jacksparow25/SIVA-browser/releases/latest/download/version.json"
+  updateUrl: "https://github.com/jacksparow25/siva-tv/releases/latest/download/version.json"
 };
